@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pepius Maximus ($PEPIUS) — Hail the Meme Emperor on Ethereum</title>
+  <meta name="description" content="Pepius Maximus ($PEPIUS) brings the golden-armored meme emperor to the Ethereum arena. Watch the Imperial Cinema, explore the Legion Archive, and hail Pepius." />
+  <meta property="og:title" content="Pepius Maximus ($PEPIUS) — On Ethereum" />
+  <meta property="og:description" content="The Meme Emperor has entered the Ethereum arena. Hail Pepius Maximus." />
+  <meta property="og:image" content="assets/og.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pepius Maximus ($PEPIUS) — On Ethereum" />
+  <meta name="twitter:description" content="The Meme Emperor has entered the Ethereum arena. Hail Pepius Maximus." />
+  <meta name="twitter:image" content="assets/og.png" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Frosted-Glass Pill Navigation -->
+  <header class="nav-shell" id="top">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="brand" href="#hero">
+        <img src="assets/pepius-logo-500.png" alt="Pepius Maximus emblem" width="34" height="34" class="brand-avatar" />
+        <span class="brand-meta">
+          <span class="brand-name">PEPIUS MAXIMUS</span>
+          <span class="brand-ticker">$PEPIUS</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#cinema">Cinema</a></li>
+        <li><a href="#lore">Chronicle</a></li>
+        <li><a href="#arena">Arena</a></li>
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#howtobuy">How to Buy</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="icon-btn" data-social="x" href="#" target="_blank" rel="noopener noreferrer" aria-label="Follow on X" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a class="icon-btn" data-social="telegram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Join Telegram" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        </a>
+        <a class="btn btn-crimson btn-sm" data-link="buy" href="https://app.uniswap.org/swap?chain=ethereum&inputCurrency=ETH" target="_blank" rel="noopener noreferrer">
+          <span>Buy $PEPIUS</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#cinema">Imperial Cinema</a>
+      <a href="#lore">Chronicle</a>
+      <a href="#arena">Colosseum Arena</a>
+      <a href="#archive">Meme Archive</a>
+      <a href="#howtobuy">How to Buy</a>
+      <div class="mobile-drawer-socials">
+        <a class="btn btn-outline-light btn-sm" data-social="x" href="#" target="_blank" rel="noopener noreferrer" hidden>X / Twitter</a>
+        <a class="btn btn-outline-light btn-sm" data-social="telegram" href="#" target="_blank" rel="noopener noreferrer" hidden>Telegram</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: Warm Travertine Alabaster Editorial Light Surface -->
+    <section class="hero" id="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="badge-row">
+            <span class="chain-pill">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.75L5.75 12.25L12 16L18.25 12.25L12 1.75ZM5.75 13.75L12 22.25L18.25 13.75L12 17.5L5.75 13.75Z"/></svg>
+              <span>ON ETHEREUM</span>
+            </span>
+            <span class="ticker-pill">$PEPIUS</span>
+            <span class="edition-tag">IMPERIAL EDITION</span>
+          </div>
+
+          <h1 class="hero-title">
+            PEPIUS<br />
+            <span class="title-accent">MAXIMUS</span>
+          </h1>
+
+          <p class="hero-lead">
+            The golden-armored Meme Emperor has entered the Ethereum arena. Flowing crimson cape, sword raised to the timeline, and one rallying cry echoing across the realm: <strong>Hail Pepius.</strong>
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-obsidian" data-link="buy" href="https://app.uniswap.org/swap?chain=ethereum&inputCurrency=ETH" target="_blank" rel="noopener noreferrer">
+              <span>Buy on Uniswap</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn btn-marble" data-link="chart" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              <span>Live Chart</span>
+            </a>
+            <a class="btn btn-ghost-dark" data-link="explorer" href="https://etherscan.io/" target="_blank" rel="noopener noreferrer">
+              <span>Etherscan</span>
+            </a>
+          </div>
+
+          <!-- Integrated Contract Address Copy Bar -->
+          <div class="ca-bar" id="ca-bar">
+            <div class="ca-label">
+              <span class="status-dot" id="ca-status-dot"></span>
+              <span>ETHEREUM CONTRACT</span>
+            </div>
+            <div class="ca-row">
+              <code class="ca-value" id="ca-value">Contract Address Coming Soon</code>
+              <button class="ca-copy-btn" id="ca-copy-btn" type="button" disabled aria-label="Copy contract address">
+                <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span id="ca-copy-label">TBA</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Motion Poster Card -->
+        <div class="hero-stage">
+          <div class="poster-card">
+            <div class="poster-top">
+              <span class="poster-fig">FIG. I // IMPERATOR</span>
+              <span class="poster-live">
+                <span class="pulse-dot"></span>
+                <span>LIVE REEL 01</span>
+              </span>
+            </div>
+
+            <div class="poster-media">
+              <video
+                id="hero-video"
+                class="poster-video"
+                src="assets/video-emperor.mp4"
+                poster="assets/poster-emperor.webp"
+                autoplay
+                muted
+                loop
+                playsinline
+              ></video>
+              <div class="poster-controls">
+                <button class="media-pill-btn" id="hero-mute-btn" type="button" aria-label="Toggle video sound">
+                  <svg class="svg-muted" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                  <svg class="svg-unmuted" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <span id="hero-mute-text">Unmute</span>
+                </button>
+                <button class="media-pill-btn" data-open-media="0" type="button" aria-label="Open cinema fullscreen">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                  <span>Cinema</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="poster-foot">
+              <div>
+                <div class="poster-caption-title">Hail Pepius Maximus</div>
+                <div class="poster-caption-sub">Golden Armor &middot; Crimson Cape &middot; Ethereum Mainnet</div>
+              </div>
+              <span class="roman-stamp">SPQR // ETH</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC DUAL-TRACK MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HAIL PEPIUS MAXIMUS</span><i class="sep-diamond"></i>
+        <span>$PEPIUS ON ETHEREUM</span><i class="sep-diamond"></i>
+        <span>THE MEME EMPEROR REIGNS</span><i class="sep-diamond"></i>
+        <span>ENTER THE ARENA</span><i class="sep-diamond"></i>
+        <span>RAISE THE BANNERS</span><i class="sep-diamond"></i>
+        <span>HAIL PEPIUS MAXIMUS</span><i class="sep-diamond"></i>
+        <span>$PEPIUS ON ETHEREUM</span><i class="sep-diamond"></i>
+        <span>THE MEME EMPEROR REIGNS</span><i class="sep-diamond"></i>
+        <span>ENTER THE ARENA</span><i class="sep-diamond"></i>
+        <span>RAISE THE BANNERS</span><i class="sep-diamond"></i>
+      </div>
+    </div>
+
+    <!-- IMPERIAL CINEMA: Dark Obsidian Colosseum Bento Showcase -->
+    <section class="section section-obsidian" id="cinema">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-gold">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10 9 16 12 10 15 10 9" fill="currentColor"/></svg>
+            <span>IMPERIAL CINEMA // MOTION REELS</span>
+          </div>
+          <h2>Arena Motion Reels</h2>
+          <p class="section-sub">Three original looping short films starring Pepius Maximus. Click any reel to launch the full-screen Cinema theater with audio and one-click MP4 download.</p>
+        </div>
+
+        <div class="cinema-bento reveal">
+          <!-- Featured Wide Reel -->
+          <article class="cinema-card cinema-featured">
+            <div class="cinema-media-wrap">
+              <video
+                src="assets/video-colonnade.mp4"
+                poster="assets/poster-colonnade.webp"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              ></video>
+              <div class="cinema-overlay">
+                <span class="reel-tag">REEL 01 // 16:9 FEATURE</span>
+                <button class="play-trigger" data-open-media="2" type="button" aria-label="Watch The Torchlit Colonnade in Cinema Modal">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="cinema-meta">
+              <div>
+                <h3>I. The Torchlit Colonnade</h3>
+                <p>Flaming stone braziers and crimson banners under a twilight sky as Pepius surveys the Ethereum realm.</p>
+              </div>
+              <div class="cinema-actions">
+                <button class="btn btn-gold-outline btn-xs" data-open-media="2" type="button">Watch Fullscreen</button>
+                <a class="btn btn-ghost-light btn-xs" href="assets/video-colonnade.mp4" download="pepius-colonnade.mp4">Download MP4</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side Reel 2 -->
+          <article class="cinema-card">
+            <div class="cinema-media-wrap square">
+              <video
+                src="assets/video-colosseum.mp4"
+                poster="assets/poster-colosseum.webp"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              ></video>
+              <div class="cinema-overlay">
+                <span class="reel-tag">REEL 02 // COLOSSEUM</span>
+                <button class="play-trigger" data-open-media="1" type="button" aria-label="Watch Arena of Green Candles in Cinema Modal">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="cinema-meta">
+              <div>
+                <h3>II. Arena of Green Candles</h3>
+                <p>Gladiator Pepius raises the blade as colossal green candles tower over the roaring stadium.</p>
+              </div>
+              <div class="cinema-actions">
+                <button class="btn btn-gold-outline btn-xs" data-open-media="1" type="button">Watch</button>
+                <a class="btn btn-ghost-light btn-xs" href="assets/video-colosseum.mp4" download="pepius-colosseum.mp4">MP4</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side Reel 3 -->
+          <article class="cinema-card">
+            <div class="cinema-media-wrap square">
+              <video
+                src="assets/video-emperor.mp4"
+                poster="assets/poster-emperor.webp"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              ></video>
+              <div class="cinema-overlay">
+                <span class="reel-tag">REEL 03 // IMPERATOR</span>
+                <button class="play-trigger" data-open-media="0" type="button" aria-label="Watch Imperator Portrait in Cinema Modal">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="cinema-meta">
+              <div>
+                <h3>III. Imperator of the Timeline</h3>
+                <p>Unshaken gaze, gleaming gold cuirass, and crimson cape rippling through rising embers.</p>
+              </div>
+              <div class="cinema-actions">
+                <button class="btn btn-gold-outline btn-xs" data-open-media="0" type="button">Watch</button>
+                <a class="btn btn-ghost-light btn-xs" href="assets/video-emperor.mp4" download="pepius-emperor.mp4">MP4</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LORE & MANIFESTO: Warm Travertine Alabaster Surface -->
+    <section class="section section-marble" id="lore">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-crimson">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <span>THE IMPERIAL CHRONICLE</span>
+          </div>
+          <h2>From the Grand Arena Rises Pepius</h2>
+          <p class="section-sub">A legendary meme emperor. The Ethereum arena. One unmistakable ticker: <strong>$PEPIUS</strong>. Built purely for culture, humor, and the legion.</p>
+        </div>
+
+        <div class="lore-layout reveal">
+          <div class="lore-feature-frame">
+            <img src="assets/hero-colonnade.webp" alt="Pepius Maximus standing before the torchlit Roman colonnade" loading="lazy" />
+            <div class="lore-frame-caption">
+              <span>PLATE II // THE MARCH ON ETHEREUM</span>
+              <span>NO PROMISES. ONLY GLORY.</span>
+            </div>
+          </div>
+
+          <div class="manifesto-grid">
+            <article class="manifesto-card">
+              <span class="roman-num">I</span>
+              <h3>Clad in Gold</h3>
+              <p>Forged in classic meme iconography and Roman imperial grandeur — golden breastplate, crimson plume, and unbothered conviction through every candle.</p>
+            </article>
+            <article class="manifesto-card">
+              <span class="roman-num">II</span>
+              <h3>One Battle Cry</h3>
+              <p>Sword raised high, Pepius rallies the timeline with two words that echo across every thread and chart room: <strong>Hail Pepius!</strong></p>
+            </article>
+            <article class="manifesto-card">
+              <span class="roman-num">III</span>
+              <h3>The Ethereum Arena</h3>
+              <p>Marching onto Ethereum mainnet where legendary meme culture endures. Open, transparent, and driven by the energy of the legion.</p>
+            </article>
+            <article class="manifesto-card">
+              <span class="roman-num">IV</span>
+              <h3>Pure Meme Ethos</h3>
+              <p>Zero complex utility gimmicks and zero hollow promises. Just crisp imperial artwork, animated reels, and a community rallying under one banner.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE COLOSSEUM TOY: Dark Obsidian Surface -->
+    <section class="section section-obsidian" id="arena">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-gold">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            <span>INTERACTIVE COLOSSEUM // DECREE ORACLE</span>
+          </div>
+          <h2>Command the Arena</h2>
+          <p class="section-sub">Test the Emperor's resolve across market conditions or cast your Imperial Verdict inside the Colosseum.</p>
+        </div>
+
+        <div class="arena-grid reveal">
+          <!-- Left: Scenario Switcher + Decree Output -->
+          <div class="arena-panel">
+            <div class="panel-top">
+              <span class="mono-tag">IMPERIAL DECREE ENGINE</span>
+              <span class="mono-tag gold-text" id="arena-mood">STATUS: IMPERIAL CALM</span>
+            </div>
+
+            <div class="scenario-tabs" role="tablist" aria-label="Market scenarios">
+              <button class="scenario-btn is-active" type="button" data-scenario="pump">Green Candle Surge</button>
+              <button class="scenario-btn" type="button" data-scenario="dip">Bear Raid</button>
+              <button class="scenario-btn" type="button" data-scenario="crab">Sideways Siege</button>
+              <button class="scenario-btn" type="button" data-scenario="whale">Whale Enters Arena</button>
+            </div>
+
+            <blockquote class="decree-box" id="decree-box">
+              <span class="decree-label">DECREE OF PEPIUS MAXIMUS</span>
+              <p class="decree-quote" id="decree-quote">"Raise the crimson banners. Green candles are merely the legion marching in formation. Hail Pepius."</p>
+            </blockquote>
+
+            <div class="arena-metrics">
+              <div class="metric-item">
+                <span class="metric-label">LEGION MORALE</span>
+                <div class="metric-bar"><div class="metric-fill" id="morale-bar" style="width: 98%"></div></div>
+                <span class="metric-val" id="morale-val">98%</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">EMPEROR COMPOSURE</span>
+                <div class="metric-bar"><div class="metric-fill gold-fill" id="composure-bar" style="width: 100%"></div></div>
+                <span class="metric-val" id="composure-val">100%</span>
+              </div>
+            </div>
+
+            <div class="decree-actions">
+              <button class="btn btn-gold btn-sm" id="copy-decree-btn" type="button">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span id="copy-decree-label">Copy Decree for X</span>
+              </button>
+              <button class="btn btn-ghost-light btn-sm" id="next-decree-btn" type="button">Next Decree</button>
+            </div>
+          </div>
+
+          <!-- Right: Colosseum Verdict (Thumbs Up / Thumbs Down) -->
+          <div class="arena-panel verdict-panel">
+            <div class="panel-top">
+              <span class="mono-tag">COLOSSEUM VERDICT</span>
+              <span class="mono-tag" id="verdict-count">GLORY VOTES: 1,420</span>
+            </div>
+
+            <div class="verdict-stage">
+              <img src="assets/emperor-portrait.webp" alt="Pepius Maximus Emperor" class="verdict-avatar" width="112" height="112" />
+              <div class="verdict-badge" id="verdict-badge">IMPERIAL APPROVAL</div>
+              <p class="verdict-readout" id="verdict-readout">The crowd roars for the Legion. Cast your verdict in the sand.</p>
+            </div>
+
+            <div class="verdict-buttons">
+              <button class="verdict-btn verdict-up" id="btn-thumb-up" type="button">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                <span>Hail Pepius (Glory)</span>
+              </button>
+              <button class="verdict-btn verdict-down" id="btn-thumb-down" type="button">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"/></svg>
+                <span>Paper Hands (Banish)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA & MEME ARCHIVE: Warm Travertine Alabaster Surface -->
+    <section class="section section-marble" id="archive">
+      <div class="container">
+        <div class="archive-head reveal">
+          <div>
+            <div class="eyebrow eyebrow-crimson">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              <span>IMPERIAL VAULT // 9 ASSETS</span>
+            </div>
+            <h2>Media &amp; Meme Archive</h2>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter media archive">
+            <button class="filter-pill is-active" type="button" data-filter="all">All (9)</button>
+            <button class="filter-pill" type="button" data-filter="video">Movies (3)</button>
+            <button class="filter-pill" type="button" data-filter="meme">Memes (6)</button>
+          </div>
+        </div>
+
+        <div class="archive-grid reveal" id="archive-grid">
+          <!-- Populated cleanly from index + static markup for instant paint -->
+          <article class="archive-card" data-kind="video" data-index="0">
+            <div class="archive-thumb">
+              <img src="assets/poster-emperor.webp" alt="Imperator of the Timeline reel" loading="lazy" />
+              <span class="kind-badge kind-video">MP4 REEL</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">Imperator of the Timeline</span>
+              <button class="archive-open-btn" data-open-media="0" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="video" data-index="1">
+            <div class="archive-thumb">
+              <img src="assets/poster-colosseum.webp" alt="Arena of Green Candles reel" loading="lazy" />
+              <span class="kind-badge kind-video">MP4 REEL</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">Arena of Green Candles</span>
+              <button class="archive-open-btn" data-open-media="1" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="video" data-index="2">
+            <div class="archive-thumb">
+              <img src="assets/poster-colonnade.webp" alt="The Torchlit Colonnade reel" loading="lazy" />
+              <span class="kind-badge kind-video">MP4 REEL</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">The Torchlit Colonnade</span>
+              <button class="archive-open-btn" data-open-media="2" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="meme" data-index="3">
+            <div class="archive-thumb">
+              <img src="assets/meme-2.webp" alt="Pepius Maximus green candles arena" loading="lazy" />
+              <span class="kind-badge">MEME 01</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">Green Candles Arena</span>
+              <button class="archive-open-btn" data-open-media="3" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="meme" data-index="4">
+            <div class="archive-thumb">
+              <img src="assets/meme-3.webp" alt="Pepius Maximus Legion Rally" loading="lazy" />
+              <span class="kind-badge">MEME 02</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">The Legion Rallies</span>
+              <button class="archive-open-btn" data-open-media="4" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="meme" data-index="5">
+            <div class="archive-thumb">
+              <img src="assets/meme-4.webp" alt="Pepius Maximus Colosseum Charge" loading="lazy" />
+              <span class="kind-badge">MEME 03</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">Colosseum Charge</span>
+              <button class="archive-open-btn" data-open-media="5" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="meme" data-index="6">
+            <div class="archive-thumb">
+              <img src="assets/meme-1.webp" alt="Pepius Maximus vs the Leviathan Shark" loading="lazy" />
+              <span class="kind-badge">MEME 04</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">Facing the Leviathan</span>
+              <button class="archive-open-btn" data-open-media="6" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="meme" data-index="7">
+            <div class="archive-thumb">
+              <img src="assets/meme-5.webp" alt="Pepius Maximus Lunar Legion" loading="lazy" />
+              <span class="kind-badge">MEME 05</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">Lunar Legion</span>
+              <button class="archive-open-btn" data-open-media="7" type="button">Inspect</button>
+            </div>
+          </article>
+
+          <article class="archive-card" data-kind="meme" data-index="8">
+            <div class="archive-thumb">
+              <img src="assets/meme-6.webp" alt="Pepius Maximus Moon Duel" loading="lazy" />
+              <span class="kind-badge">MEME 06</span>
+            </div>
+            <div class="archive-meta">
+              <span class="archive-title">Duel on the Moon</span>
+              <button class="archive-open-btn" data-open-media="8" type="button">Inspect</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO BUY & ETHEREUM LAUNCH HUB: Obsidian Colosseum Surface -->
+    <section class="section section-obsidian" id="howtobuy">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-gold">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.75L5.75 12.25L12 16L18.25 12.25L12 1.75ZM5.75 13.75L12 22.25L18.25 13.75L12 17.5L5.75 13.75Z"/></svg>
+            <span>ETHEREUM MAINNET // ENTER THE ARENA</span>
+          </div>
+          <h2>How to Acquire $PEPIUS</h2>
+          <p class="section-sub">Three straightforward steps to join the Legion on Ethereum via Uniswap.</p>
+        </div>
+
+        <div class="steps-bento reveal">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <h3>Prepare an ETH Wallet</h3>
+            <p>Install a trusted Ethereum wallet such as Rabby or MetaMask and fund it with ETH for your swap and network gas.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <h3>Connect to Uniswap</h3>
+            <p>Open Uniswap on Ethereum mainnet, connect your wallet, and verify the official $PEPIUS contract address from this page.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <h3>Swap ETH for $PEPIUS</h3>
+            <p>Select ETH to $PEPIUS, review the transaction details, confirm the swap, and raise your banner in the Legion.</p>
+          </article>
+        </div>
+
+        <!-- Live Ethereum Telemetry Card -->
+        <div class="telemetry-card reveal" id="telemetry-card">
+          <div class="telemetry-head">
+            <div>
+              <span class="mono-tag gold-text">ETHEREUM ARENA TELEMETRY</span>
+              <h3>Live Market Feed</h3>
+            </div>
+            <span class="telemetry-pill" id="telemetry-status">LIVE ON LAUNCH</span>
+          </div>
+
+          <div class="telemetry-grid">
+            <div class="stat-box">
+              <span class="stat-label">PRICE (USD)</span>
+              <strong class="stat-value" id="stat-price">Awaiting Launch</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">24H CHANGE</span>
+              <strong class="stat-value" id="stat-change">--</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">LIQUIDITY</span>
+              <strong class="stat-value" id="stat-liq">--</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">FDV / MCAP</span>
+              <strong class="stat-value" id="stat-fdv">--</strong>
+            </div>
+          </div>
+
+          <div class="telemetry-actions">
+            <a class="btn btn-gold" data-link="buy" href="https://app.uniswap.org/swap?chain=ethereum&inputCurrency=ETH" target="_blank" rel="noopener noreferrer">
+              <span>Swap on Uniswap</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn btn-gold-outline" data-link="chart" href="https://dexscreener.com/ethereum" target="_blank" rel="noopener noreferrer">Open Dexscreener</a>
+            <a class="btn btn-ghost-light" data-link="explorer" href="https://etherscan.io/" target="_blank" rel="noopener noreferrer">Inspect on Etherscan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ: Warm Travertine Alabaster Surface -->
+    <section class="section section-marble" id="faq">
+      <div class="container faq-container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-crimson">
+            <span>FREQUENTLY ASKED</span>
+          </div>
+          <h2>Imperial Dispatch</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>What is Pepius Maximus ($PEPIUS)?</summary>
+            <p>Pepius Maximus ($PEPIUS) is an Ethereum meme token celebrating Roman imperial frog-emperor culture, original animated short reels, and community memes under the rallying cry "Hail Pepius."</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which network does this $PEPIUS launch on?</summary>
+            <p>This $PEPIUS token launches exclusively on Ethereum mainnet. Always double-check the verified contract address displayed in the hero bar above before swapping on Uniswap.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where can I download the memes and short films?</summary>
+            <p>Every animated MP4 reel in the Imperial Cinema and every meme artwork in the Archive can be inspected in full-screen and downloaded directly with one click.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is $PEPIUS an investment or financial advice?</summary>
+            <p>No. $PEPIUS is a meme token created purely for entertainment and internet culture. Digital assets are highly volatile — always do your own research.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARP EDITORIAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/pepius-logo-500.png" alt="Pepius Maximus emblem" width="44" height="44" class="brand-avatar" />
+        <div>
+          <div class="footer-title">PEPIUS MAXIMUS <span>$PEPIUS</span></div>
+          <div class="footer-sub">Hail the Meme Emperor &middot; Ethereum Mainnet</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#cinema">Cinema</a>
+        <a href="#lore">Chronicle</a>
+        <a href="#arena">Arena</a>
+        <a href="#archive">Archive</a>
+        <a href="#howtobuy">How to Buy</a>
+        <a data-social="x" href="#" target="_blank" rel="noopener noreferrer" hidden>X</a>
+        <a data-social="telegram" href="#" target="_blank" rel="noopener noreferrer" hidden>Telegram</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Entertainment only. $PEPIUS is a meme token with no intrinsic value or expectation of financial return. Cryptocurrency is volatile; do your own research.</p>
+      <span class="roman-stamp">HAIL PEPIUS // ETH</span>
+    </div>
+  </footer>
+
+  <!-- FULLSCREEN CINEMA & LIGHTBOX MODAL -->
+  <div class="media-modal" id="media-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-bar">
+        <div>
+          <span class="mono-tag gold-text" id="modal-tag">REEL</span>
+          <h3 id="modal-title">Pepius Maximus</h3>
+        </div>
+        <div class="modal-bar-actions">
+          <a class="btn btn-gold btn-xs" id="modal-download" href="#" download>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download</span>
+          </a>
+          <button class="modal-close-btn" id="modal-close" type="button" aria-label="Close modal">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-stage" id="modal-stage"></div>
+
+      <div class="modal-nav">
+        <button class="btn btn-ghost-light btn-xs" id="modal-prev" type="button">Previous</button>
+        <span class="mono-tag" id="modal-counter">1 / 9</span>
+        <button class="btn btn-ghost-light btn-xs" id="modal-next" type="button">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
