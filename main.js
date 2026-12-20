@@ -1,6 +1,6 @@
 const CONFIG = {
-  CONTRACT_ADDRESS: "",
-  X_URL: "",
+  CONTRACT_ADDRESS: "0x9d3cc64ae4268b0384302978563a7794870581bc",
+  X_URL: "https://x.com/Pepius_maximusX",
   TELEGRAM_URL: ""
 };
 
